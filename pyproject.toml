@@ -1,0 +1,60 @@
+# AI: Pedi para o Claude Code gerar uma configuração moderna em Python, muito mais declarativa.
+
+[tool.pyright]
+typeCheckingMode = "strict"
+diagnosticMode = "workspace"
+useLibraryCodeForTypes = true
+reportMissingTypeStubs = false
+reportUnknownMemberType = false
+venvPath = "."
+venv = ".venv"
+include = ["src"]
+exclude = ["**/__pycache__", "build"]
+
+typeCheckingMode = "strict"
+pythonVersion = "3.12"
+useLibraryCodeForTypes = true
+
+strictListInference = true
+strictDictionaryInference = true
+strictSetInference = true
+strictParameterNoneValue = true
+
+reportMissingParameterType = "error"
+reportMissingTypeArgument = "error"
+reportUnknownParameterType = "error"
+reportUnknownArgumentType = "error"
+reportUnknownVariableType = "warning"
+reportUnknownMemberType = "warning"
+
+reportImplicitOverride = "error"
+reportSelfClsParameterName = "error"
+reportPrivateUsage = "error"
+reportConstantRedefinition = "error"
+
+reportUnusedImport = "error"
+reportUnusedVariable = "error"
+reportUnusedExpression = "error"
+reportDuplicateImport = "error"
+reportShadowedImports = "error"
+
+reportImplicitStringConcatenation = "warning"
+reportUnnecessaryIsInstance = "warning"
+reportUnnecessaryCast = "warning"
+reportUnnecessaryComparison = "warning"
+reportUnnecessaryTypeIgnoreComment = "warning"
+reportMatchNotExhaustive = "error
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "C90", "SIM", "RUF"]
+ignore = []
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.format]
+quote-style = "double"
