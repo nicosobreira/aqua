@@ -3,7 +3,7 @@ def main():
 
 
 # AI: Por que usar esse if e declarar a função main?
-# - Manter o escopo global limpo
-# - Possibilita testes unitários
+# - Manter o escopo global limpo;
+# - Possibilita testes unitários.
 if __name__ == "__main__":
     main()
