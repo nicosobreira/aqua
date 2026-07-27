@@ -1,5 +1,5 @@
 {
-  description = "Python 3.11 development environment";
+  description = "Python 3.12";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
@@ -15,9 +15,11 @@
       pkgs = import nixpkgs {inherit system;};
     in {
       devShells.default = pkgs.mkShell {
-        nativeBuildInputs = with pkgs; [
+        buildInputs = with pkgs; [
           python312
+        ];
 
+        nativeBuildInputs = with pkgs; [
           pyright
           ruff
         ];
