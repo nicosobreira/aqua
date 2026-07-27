@@ -1,5 +1,6 @@
-# AI: Pedi para o Claude Code gerar uma configuração moderna em Python, muito mais declarativa.
+# AI: Pedi para o Claude Code gerar uma configuração moderna para o desenvolvimento em Python, muito mais declarativa e que impeça erros triviais.
 
+# Verifica se os tipos das variáveis estão certos.
 [tool.pyright]
 typeCheckingMode = "strict"
 diagnosticMode = "workspace"
@@ -43,12 +44,13 @@ reportUnnecessaryIsInstance = "warning"
 reportUnnecessaryCast = "warning"
 reportUnnecessaryComparison = "warning"
 reportUnnecessaryTypeIgnoreComment = "warning"
-reportMatchNotExhaustive = "error
+reportMatchNotExhaustive = "error"
 
 [tool.ruff]
 line-length = 100
 target-version = "py312"
 
+# Ferramenta de linting. Previne erros / más práticas comuns, como não usar uma variável declarada.
 [tool.ruff.lint]
 select = ["E", "F", "W", "B", "UP", "C90", "SIM", "RUF"]
 ignore = []
