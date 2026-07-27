@@ -16,7 +16,7 @@
     in {
       devShells.default = pkgs.mkShell {
         buildInputs = with pkgs; [
-          python312
+          python3
         ];
 
         nativeBuildInputs = with pkgs; [

@@ -2,19 +2,15 @@
 
 # Verifica se os tipos das variáveis estão certos.
 [tool.pyright]
+pythonVersion = "3.13"
+
 typeCheckingMode = "strict"
 diagnosticMode = "workspace"
 useLibraryCodeForTypes = true
-reportMissingTypeStubs = false
-reportUnknownMemberType = false
 venvPath = "."
 venv = ".venv"
 include = ["src"]
 exclude = ["**/__pycache__", "build"]
-
-typeCheckingMode = "strict"
-pythonVersion = "3.12"
-useLibraryCodeForTypes = true
 
 strictListInference = true
 strictDictionaryInference = true
@@ -23,6 +19,7 @@ strictParameterNoneValue = true
 
 reportMissingParameterType = "error"
 reportMissingTypeArgument = "error"
+reportMissingTypeStubs = false
 reportUnknownParameterType = "error"
 reportUnknownArgumentType = "error"
 reportUnknownVariableType = "warning"
@@ -47,8 +44,8 @@ reportUnnecessaryTypeIgnoreComment = "warning"
 reportMatchNotExhaustive = "error"
 
 [tool.ruff]
+target-version = "py313"
 line-length = 100
-target-version = "py312"
 
 # Ferramenta de linting. Previne erros / más práticas comuns, como não usar uma variável declarada.
 [tool.ruff.lint]
